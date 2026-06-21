@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio personnel interactif et moderne.">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="scroll-progress"></div>
+
+    <nav class="navbar">
+        <div class="logo">Pape DG.</div>
+        <div class="nav-actions">
+            <ul class="nav-links">
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#education">Formation</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" class="nav-btn" aria-label="Changer de thème">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Menu principal">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero section">
+            <div class="hero-content">
+                <h2 class="subtitle">Bonjour, je suis</h2>
+                <h1 class="title">Pape Djibril Gaye</h1>
+                <p class="description">Étudiant en Licence 3 Génie Logiciel, passionné par l’informatique, le
+                    développement d’applications et les réseaux.</p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">En savoir plus</a>
+                    <a href="#contact" class="btn btn-secondary">Me contacter</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="profile-container">
+                    <img src="assets/profil.jpeg" alt="Photo de Pape Djibril Gaye" class="profile-pic"
+                        id="profile-image">
+                    <div class="photo-placeholder">
+                        <i class="fas fa-user"></i>
+                        <p>PDG</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about section hidden">
+            <h2 class="section-title">À Propos de Moi</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Je m'appelle <strong>Pape Djibril Gaye</strong>, étudiant en Licence 3 Génie Logiciel à Supdeco,
+                        campus de Thiès. Passionné par l’informatique et les nouvelles technologies, je m’intéresse
+                        particulièrement au développement d’applications, à la gestion des bases de données et aux
+                        réseaux informatiques.</p>
+                    <p>À travers mon parcours académique et mes projets, j’ai acquis des compétences dans plusieurs
+                        domaines de l’informatique notamment le développement web, l’administration des bases de données
+                        et la conception de systèmes informatiques.</p>
+                    <p>Mon objectif est de devenir un ingénieur logiciel compétent capable de concevoir et développer
+                        des solutions informatiques performantes et innovantes.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="education section hidden">
+            <h2 class="section-title">🎓 Formation</h2>
+            <div class="education-card glass-card-alt">
+                <h3>Licence 3 Génie Logiciel</h3>
+                <h4>Supdeco – Campus de Thiès</h4>
+                <p>Formation axée sur :</p>
+                <ul class="education-list">
+                    <li>Le développement d’applications</li>
+                    <li>Les bases de données</li>
+                    <li>Les réseaux informatiques</li>
+                    <li>Le génie logiciel</li>
+                    <li>Le DevOps</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="skills" class="skills section hidden">
+            <h2 class="section-title">💻 Compétences Techniques</h2>
+            <div class="skills-grid">
+                <div class="skill-category glass-card-alt">
+                    <h3>Langages</h3>
+                    <div class="tags">
+                        <span class="tag"><i class="fab fa-python" style="color: #3776AB;"></i> Python</span>
+                        <span class="tag"><i class="fab fa-php" style="color: #777BB4;"></i> PHP</span>
+                        <span class="tag"><i class="fas fa-database" style="color: #00758F;"></i> SQL</span>
+                        <span class="tag"><i class="fas fa-code" style="color: #F29111;"></i> PL/SQL</span>
+                        <span class="tag"><i class="fab fa-js" style="color: #F7DF1E;"></i> JavaScript</span>
+                        <span class="tag"><i class="fas fa-terminal" style="color: #01579B;"></i> Dart</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card-alt">
+                    <h3>Développement Web</h3>
+                    <div class="tags">
+                        <span class="tag"><i class="fab fa-html5" style="color: #E34F26;"></i> HTML5 / <i class="fab fa-css3-alt" style="color: #1572B6;"></i> CSS3</span>
+                        <span class="tag"><i class="fab fa-laravel" style="color: #FF2D20;"></i> Laravel</span>
+                        <span class="tag"><svg viewBox="0 0 24 24" style="width:1.1em; height:1.1em; fill:#38BDF8;"><path d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.002 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.337 6.182 14.976 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.513 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C9.663 13.382 8.302 12 5.327 12z"/></svg> Tailwind CSS</span>
+                        <span class="tag"><i class="fas fa-bolt" style="color: #646CFF;"></i> Vite</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card-alt">
+                    <h3>Développement Mobile</h3>
+                    <div class="tags">
+                        <span class="tag"><svg viewBox="0 0 24 24" style="width:1.1em; height:1.1em; fill:#02569B;"><path d="M14.314 0L2.3 12 6 15.7 21.6 0h-7.286zm7.286 11.429L15.6 17.143l-3.7-3.7-3.7 3.7 7.4 7.4H22.8l3.7-3.7-4.9-9.429z"/></svg> Flutter</span>
+                        <span class="tag"><i class="fas fa-terminal" style="color: #01579B;"></i> Dart Mobile</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card-alt">
+                    <h3>Bases de données & Modélisation</h3>
+                    <div class="tags">
+                        <span class="tag"><i class="fas fa-database" style="color: #4479A1;"></i> MySQL</span>
+                        <span class="tag"><i class="fas fa-database" style="color: #F80000;"></i> Oracle Database</span>
+                        <span class="tag"><i class="fas fa-sitemap" style="color: #a855f7;"></i> Modélisation (Merise)</span>
+                        <span class="tag"><i class="fas fa-project-diagram" style="color: #06b6d4;"></i> Conception UML</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card-alt">
+                    <h3>Réseaux & Systèmes</h3>
+                    <div class="tags">
+                        <span class="tag"><i class="fas fa-network-wired" style="color: #06b6d4;"></i> Cisco Packet Tracer</span>
+                        <span class="tag"><i class="fas fa-route" style="color: #a855f7;"></i> Routage (RIPv2)</span>
+                        <span class="tag"><i class="fas fa-shield-alt" style="color: #f43f5e;"></i> Filtrage ACL</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card-alt">
+                    <h3>Data Science & IA</h3>
+                    <div class="tags">
+                        <span class="tag"><i class="fas fa-brain" style="color: #FF5722;"></i> Intelligence Artificielle</span>
+                        <span class="tag"><i class="fas fa-chart-bar" style="color: #F2C811;"></i> Power BI</span>
+                        <span class="tag"><i class="fas fa-cogs" style="color: #43B02A;"></i> Anaconda</span>
+                        <span class="tag"><i class="fas fa-book-open" style="color: #F37626;"></i> Jupyter Notebooks</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card-alt">
+                    <h3>DevOps, Tests & Outils</h3>
+                    <div class="tags">
+                        <span class="tag"><i class="fab fa-git-alt" style="color: #F05032;"></i> Git / <i class="fab fa-github"></i> GitHub</span>
+                        <span class="tag"><i class="fab fa-docker" style="color: #2496ED;"></i> Docker</span>
+                        <span class="tag"><i class="fas fa-vial" style="color: #E22424;"></i> PHPUnit (TDD)</span>
+                        <span class="tag"><i class="fab fa-npm" style="color: #CB3837;"></i> Composer / NPM</span>
+                        <span class="tag"><i class="fas fa-server" style="color: #FB7A24;"></i> XAMPP</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section hidden">
+            <h2 class="section-title">🚀 Projets Réalisés</h2>
+            
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="web">Web & Laravel</button>
+                <button class="filter-btn" data-filter="mobile">Applications Mobiles</button>
+                <button class="filter-btn" data-filter="database">Bases de Données & Tests</button>
+                <button class="filter-btn" data-filter="network">Réseaux</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Projet 1: papiibudjet (Laravel) -->
+                <div class="project-card" data-category="web">
+                    <div class="project-info">
+                        <div class="project-header">
+                            <span class="project-category-tag">Web & Finances</span>
+                            <h3>papiibudjet</h3>
+                        </div>
+                        <p class="project-desc">Application Laravel complète de comptabilité et gestion des ventes, des produits et des dépenses en temps réel.</p>
+                        <p class="project-context"><em>Conception de tableaux de bord financiers interactifs avec TailwindCSS et Vite.</em></p>
+                        <div class="project-tech">
+                            <span class="tech-tag"><i class="fab fa-laravel" style="color: #FF2D20;"></i> Laravel</span>
+                            <span class="tech-tag"><i class="fas fa-database" style="color: #4479A1;"></i> MySQL</span>
+                            <span class="tech-tag"><svg viewBox="0 0 24 24" style="width:1em; height:1em; fill:#38BDF8; display:inline-block; vertical-align:middle;"><path d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.002 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.337 6.182 14.976 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.513 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C9.663 13.382 8.302 12 5.327 12z"/></svg> Tailwind CSS</span>
+                            <span class="tech-tag"><i class="fab fa-git-alt" style="color: #F05032;"></i> Git</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 2: myfriends (Flutter) -->
+                <div class="project-card" data-category="mobile">
+                    <div class="project-info">
+                        <div class="project-header">
+                            <span class="project-category-tag">Mobile (Flutter)</span>
+                            <h3>myfriends</h3>
+                        </div>
+                        <p class="project-desc">Application mobile de gestion de réseaux de contacts avec catégorisation des amis (meilleurs amis, groupes) et fiches de profils.</p>
+                        <p class="project-context"><em>Développement cross-platform avec gestion des états d'interfaces complexes.</em></p>
+                        <div class="project-tech">
+                            <span class="tech-tag"><svg viewBox="0 0 24 24" style="width:1em; height:1em; fill:#02569B; display:inline-block; vertical-align:middle;"><path d="M14.314 0L2.3 12 6 15.7 21.6 0h-7.286zm7.286 11.429L15.6 17.143l-3.7-3.7-3.7 3.7 7.4 7.4H22.8l3.7-3.7-4.9-9.429z"/></svg> Flutter</span>
+                            <span class="tech-tag"><i class="fas fa-terminal" style="color: #01579B;"></i> Dart</span>
+                            <span class="tech-tag"><i class="fas fa-layer-group" style="color: #06b6d4;"></i> Widgets</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 3: Wave Clone (Flutter) -->
+                <div class="project-card" data-category="mobile">
+                    <div class="project-info">
+                        <div class="project-header">
+                            <span class="project-category-tag">Mobile (Fintech)</span>
+                            <h3>Clone Wave Money</h3>
+                        </div>
+                        <p class="project-desc">Réplication pixel-perfect de l'application de paiement Wave Money Sénégal (transactions, transferts par QR code, soldes).</p>
+                        <p class="project-context"><em>Design d'interface fidèle avec intégration des parcours d'utilisation mobile sénégalais.</em></p>
+                        <div class="project-tech">
+                            <span class="tech-tag"><svg viewBox="0 0 24 24" style="width:1em; height:1em; fill:#02569B; display:inline-block; vertical-align:middle;"><path d="M14.314 0L2.3 12 6 15.7 21.6 0h-7.286zm7.286 11.429L15.6 17.143l-3.7-3.7-3.7 3.7 7.4 7.4H22.8l3.7-3.7-4.9-9.429z"/></svg> Flutter</span>
+                            <span class="tech-tag"><i class="fas fa-terminal" style="color: #01579B;"></i> Dart</span>
+                            <span class="tech-tag"><i class="fas fa-wallet" style="color: #a855f7;"></i> Fintech UI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 4: AL HIMMA Medical (Laravel) -->
+                <div class="project-card" data-category="web">
+                    <div class="project-info">
+                        <div class="project-header">
+                            <span class="project-category-tag">Web & DevOps</span>
+                            <h3>AL HIMMA Medical</h3>
+                        </div>
+                        <p class="project-desc">Développement d’une application web médicale de gestion d’informations cliniques et de suivi des dossiers patients.</p>
+                        <p class="project-context"><em>Réalisation d'un pipeline DevOps de groupe pour un déploiement continu.</em></p>
+                        <div class="project-tech">
+                            <span class="tech-tag"><i class="fab fa-laravel" style="color: #FF2D20;"></i> Laravel</span>
+                            <span class="tech-tag"><i class="fas fa-database" style="color: #4479A1;"></i> MySQL</span>
+                            <span class="tech-tag"><i class="fab fa-github" style="color: #f8fafc;"></i> GitHub</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 5: calculatrice-phpunit (PHPUnit/TDD) -->
+                <div class="project-card" data-category="database">
+                    <div class="project-info">
+                        <div class="project-header">
+                            <span class="project-category-tag">Tests Unitaires (TDD)</span>
+                            <h3>Calculatrice PHPUnit</h3>
+                        </div>
+                        <p class="project-desc">Module de calculatrice développé en approche TDD (Test-Driven Development) validé par des suites de tests unitaires PHPUnit.</p>
+                        <p class="project-context"><em>Mise en place de tests d'intégrations et couverture logicielle complète.</em></p>
+                        <div class="project-tech">
+                            <span class="tech-tag"><i class="fab fa-php" style="color: #777BB4;"></i> PHP</span>
+                            <span class="tech-tag"><i class="fas fa-vial" style="color: #E22424;"></i> PHPUnit</span>
+                            <span class="tech-tag"><i class="fas fa-code" style="color: #CB3837;"></i> Composer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 6: Simulateur de Routage RIPv2 -->
+                <div class="project-card" data-category="network">
+                    <div class="project-info">
+                        <div class="project-header">
+                            <span class="project-category-tag">Réseaux</span>
+                            <h3>Topologie RIPv2</h3>
+                        </div>
+                        <p class="project-desc">Conception et configuration d'une topologie réseau multi-sites sécurisée sous Cisco Packet Tracer utilisant le protocole RIPv2.</p>
+                        <p class="project-context"><em>Sécurisation des liaisons et filtrage des paquets réseaux par listes d'accès (ACL).</em></p>
+                        <div class="project-tech">
+                            <span class="tech-tag"><i class="fas fa-network-wired" style="color: #06b6d4;"></i> Cisco Packet Tracer</span>
+                            <span class="tech-tag"><i class="fas fa-shield-alt" style="color: #f43f5e;"></i> ACL</span>
+                            <span class="tech-tag"><i class="fas fa-route" style="color: #a855f7;"></i> RIPv2</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section hidden">
+            <h2 class="section-title">📞 Contact</h2>
+            <p class="contact-text">N'hésitez pas à me contacter pour toute opportunité ou collaboration. Vous pouvez m'envoyer un message via le formulaire ci-dessous ou me joindre sur mes réseaux.</p>
+
+            <div class="contact-container">
+                <!-- Formulaire de contact interactif -->
+                <form id="contact-form" class="contact-form glass-card-alt">
+                    <div class="form-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" name="name" required placeholder="Votre nom et prénom">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Adresse Email</label>
+                        <input type="email" id="email" name="email" required placeholder="nom@exemple.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Votre message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-submit">
+                        <span class="btn-text">Envoyer le message</span>
+                        <span class="spinner-icon"><i class="fas fa-circle-notch fa-spin"></i></span>
+                    </button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+
+                <!-- Liens de contact -->
+                <div class="contact-links-grid">
+                    <a href="mailto:papindaraw@gmail.com" class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <span>papindaraw@gmail.com</span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/papiico" target="_blank" class="contact-item">
+                        <div class="contact-icon"><i class="fab fa-github"></i></div>
+                        <div class="contact-details">
+                            <h3>GitHub</h3>
+                            <span>github.com/papiico</span>
+                        </div>
+                    </a>
+                    <a href="tel:+221773306785" class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div class="contact-details">
+                            <h3>Téléphone</h3>
+                            <span>+221 77 330 67 85</span>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/22249766236" target="_blank" class="contact-item">
+                        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div class="contact-details">
+                            <h3>WhatsApp</h3>
+                            <span>+222 49 766 236</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Pape Djibril Gaye. Tous droits réservés.</p>
+    </footer>
+
+    <!-- Bouton Retour en Haut -->
+    <button id="back-to-top" aria-label="Retour en haut de la page">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
